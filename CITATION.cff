@@ -12,6 +12,7 @@ authors:
   - family-names: "Valadares"
     given-names: "Carlos Henrique Rodrigues"
     affiliation: "Universidade Federal de Minas Gerais"
+    orcid: "https://orcid.org/0000-0002-8999-6216"
 
 repository-code: "https://github.com/lab-delta-ufmg/sabIA"
 url: "https://sabia-ufmg.vercel.app/"
