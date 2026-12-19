@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+type: software
+message: "Se utilizar o sabIA em sua pesquisa, cite este software."
+title: "sabIA: Saberes sobre Inteligência Artificial para Aprendizagem de Línguas"
+
+authors:
+  - family-names: "Gomes Junior"
+    given-names: "Ronaldo Corrêa"
+    affiliation: "Universidade Federal de Minas Gerais"
+    orcid: "https://orcid.org/0000-0003-4165-8629"
+
+  - family-names: "Valadares"
+    given-names: "Carlos Henrique Rodrigues"
+    affiliation: "Universidade Federal de Minas Gerais"
+
+repository-code: "https://github.com/lab-delta-ufmg/sabIA"
+url: "https://sabia-ufmg.vercel.app/"
+
+abstract: >-
+  Plataforma de curadoria de ferramentas de inteligência
+  artificial para a educação linguística, desenvolvida
+  no âmbito do projeto de extensão sabIA, da Faculdade
+  de Letras da Universidade Federal de Minas Gerais.
+
+keywords:
+  - inteligência artificial
+  - educação linguística
+  - letramentos críticos em IA
+  - tecnologias digitais
+  - recursos educacionais abertos
